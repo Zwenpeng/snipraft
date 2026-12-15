@@ -4,11 +4,11 @@
 
 **Turn screenshots into a visual brief for your coding agent.**
 
-[**Try it in your browser →**](https://zwenpeng.github.io/snipraft/) · [Download offline HTML](https://github.com/Zwenpeng/snipraft/releases/latest/download/snipraft.html) · [Example ZIP](https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/example.zip) · [简体中文](docs/zh.md)
+[**Try&nbsp;the&nbsp;demo&nbsp;→**](https://zwenpeng.github.io/snipraft/)&nbsp;·&nbsp;[Download&nbsp;HTML](https://github.com/Zwenpeng/snipraft/releases/latest/download/snipraft.html) &emsp; [Example&nbsp;ZIP](https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/example.zip)&nbsp;·&nbsp;[简体中文](docs/zh.md)
 
 [![Build and browser tests](https://github.com/Zwenpeng/snipraft/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Zwenpeng/snipraft/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/Zwenpeng/snipraft?color=6343e9)](https://github.com/Zwenpeng/snipraft/releases/latest)
-[![MIT license](https://img.shields.io/badge/license-MIT-6343e9)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Zwenpeng/snipraft?color=6741dd)](https://github.com/Zwenpeng/snipraft/releases/latest)
+[![MIT license](https://img.shields.io/badge/license-MIT-6741dd)](LICENSE)
 
 [![Three screenshot crops become one page. Keep the navigation, edit the hero and reuse the card layout.](docs/hero.webp)](https://zwenpeng.github.io/snipraft/)
 

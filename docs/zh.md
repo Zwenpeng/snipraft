@@ -4,11 +4,11 @@
 
 **把截图拼成网页草图，让编程助手看懂每个区域该怎么改。**
 
-[**在线体验 →**](https://zwenpeng.github.io/snipraft/) · [下载离线版](https://github.com/Zwenpeng/snipraft/releases/latest/download/snipraft.html) · [示例交付包](https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/example.zip) · [English](../README.md)
+[**在线体验 →**](https://zwenpeng.github.io/snipraft/)&nbsp;·&nbsp;[下载离线版](https://github.com/Zwenpeng/snipraft/releases/latest/download/snipraft.html) &emsp; [示例交付包](https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/example.zip)&nbsp;·&nbsp;[English](../README.md)
 
 [![构建和浏览器测试](https://github.com/Zwenpeng/snipraft/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Zwenpeng/snipraft/actions/workflows/ci.yml)
-[![最新版本](https://img.shields.io/github/v/release/Zwenpeng/snipraft?color=6343e9)](https://github.com/Zwenpeng/snipraft/releases/latest)
-[![MIT 许可证](https://img.shields.io/badge/license-MIT-6343e9)](../LICENSE)
+[![最新版本](https://img.shields.io/github/v/release/Zwenpeng/snipraft?color=6741dd)](https://github.com/Zwenpeng/snipraft/releases/latest)
+[![MIT 许可证](https://img.shields.io/badge/license-MIT-6741dd)](../LICENSE)
 
 [![从三张截图分别裁出导航、首屏和功能卡片，拼成一张合成器商店页面](hero-zh.webp)](https://zwenpeng.github.io/snipraft/)
 
