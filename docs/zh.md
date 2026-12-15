@@ -1,14 +1,24 @@
-# Snipraft
+<div align="center">
 
-**把不同截图里的局部拼成一张网页草图，再把每个区域的修改要求交给编程 Agent。**
+# <img src="mark.png" alt="" width="32" height="32" align="absmiddle"> Snipraft
 
-[**打开在线演示**](https://zwenpeng.github.io/snipraft/) · [下载单文件离线版](https://github.com/Zwenpeng/snipraft/releases/latest/download/snipraft.html) · [示例交付包](https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/example.zip) · [English](../README.md)
+**把截图拼成网页草图，让编程助手看懂每个区域该怎么改。**
 
-![Snipraft 中文工作台，示例页面分别从三张参考图裁出导航、首屏和功能卡片](editor-zh.png)
+[**在线体验 →**](https://zwenpeng.github.io/snipraft/) · [下载离线版](https://github.com/Zwenpeng/snipraft/releases/latest/download/snipraft.html) · [示例交付包](https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/example.zip) · [English](../README.md)
+
+[![构建和浏览器测试](https://github.com/Zwenpeng/snipraft/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Zwenpeng/snipraft/actions/workflows/ci.yml)
+[![最新版本](https://img.shields.io/github/v/release/Zwenpeng/snipraft?color=6343e9)](https://github.com/Zwenpeng/snipraft/releases/latest)
+[![MIT 许可证](https://img.shields.io/badge/license-MIT-6343e9)](../LICENSE)
+
+[![从三张截图分别裁出导航、首屏和功能卡片，拼成一张合成器商店页面](hero-zh.webp)](https://zwenpeng.github.io/snipraft/)
+
+</div>
+
+从第一张图保留导航，给第二张图的首屏换个按钮，再参考第三张图的卡片布局。Snipraft 把草图、裁图、坐标和每一块的修改说明打包成 ZIP，方便你交给编程助手。
 
 ## 三分钟体验
 
-用桌面浏览器打开下载的 `snipraft.html`，点右上角「中文」。无需账号和模型密钥。已安装 Node.js 22 或更高版本的用户也可运行下面的命令，再打开终端显示的地址。
+[打开在线演示](https://zwenpeng.github.io/snipraft/)，或用桌面浏览器打开下载的 `snipraft.html`，点右上角「中文」。无需账号和模型密钥。已安装 Node.js 22 或更高版本的用户也可运行下面的命令，再打开终端显示的地址。
 
 ```sh
 npx --yes https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/snipraft-1.0.0.tgz
@@ -21,6 +31,8 @@ npx --yes https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/snipraft
 > 先读 design/BRIEF.md 和 design/layout.json，再看 layout.png、map.png 和编号裁图。请用项目现有组件实现这个页面，按各区域的说明处理。保留锁定导航，在手机上把三列卡片改成单列。完成后验证桌面和手机宽度，并测试试听按钮。
 
 工具负责准备设计资料，由编程助手生成代码。软件不会主动连接模型或发送文件。
+
+![Snipraft 中文工作台，左侧为参考图，右侧为选中区域的设计意图和颜色](editor-zh.png)
 
 ## 制作自己的页面
 

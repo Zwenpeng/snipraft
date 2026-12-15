@@ -1,16 +1,24 @@
-# Snipraft
+<div align="center">
 
-**Cut three screenshots into one page. Give your coding agent a picture and a plan.**
+# <img src="docs/mark.png" alt="" width="32" height="32" align="absmiddle"> Snipraft
 
-Keep the navigation from one mockup, change the hero from another and borrow a third layout for feature cards. Snipraft turns the composition into numbered crops, a pixel layout and a Markdown brief. It runs in your browser without a model, account or API key.
+**Turn screenshots into a visual brief for your coding agent.**
 
-[**Open the live demo**](https://zwenpeng.github.io/snipraft/) · [Download the offline editor](https://github.com/Zwenpeng/snipraft/releases/latest/download/snipraft.html) · [Example ZIP](https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/example.zip) · [中文说明](docs/zh.md) · [CI](https://github.com/Zwenpeng/snipraft/actions/workflows/ci.yml)
+[**Try it in your browser →**](https://zwenpeng.github.io/snipraft/) · [Download offline HTML](https://github.com/Zwenpeng/snipraft/releases/latest/download/snipraft.html) · [Example ZIP](https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/example.zip) · [简体中文](docs/zh.md)
 
-![Snipraft editor with three sources on the left, a composed synth landing page and instructions for the hero on the right](docs/editor.png)
+[![Build and browser tests](https://github.com/Zwenpeng/snipraft/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Zwenpeng/snipraft/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Zwenpeng/snipraft?color=6343e9)](https://github.com/Zwenpeng/snipraft/releases/latest)
+[![MIT license](https://img.shields.io/badge/license-MIT-6343e9)](LICENSE)
+
+[![Three screenshot crops become one page. Keep the navigation, edit the hero and reuse the card layout.](docs/hero.webp)](https://zwenpeng.github.io/snipraft/)
+
+</div>
+
+Keep the navigation from one screenshot, change the hero button from another and borrow the card layout from a third. Snipraft packages your layout, crops and per-region notes in a ZIP. Everything runs in your browser, with no account or API key.
 
 ## Try it in three minutes
 
-Open the downloaded **snipraft.html** in a recent desktop browser. Or run this command with Node.js 22+ and open the printed local address.
+[Open the demo](https://zwenpeng.github.io/snipraft/) or download **snipraft.html** and open it offline in a desktop browser. To run a local server with Node.js 22+, use the command below and open the printed address.
 
 ```sh
 npx --yes https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/snipraft-1.0.0.tgz
@@ -23,6 +31,8 @@ npx --yes https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/snipraft
 > Read design/BRIEF.md and design/layout.json. Inspect design/layout.png and the numbered crops. Implement the page with our existing components. Keep the navigation, make the hero button open a playable demo and stack the cards on mobile. Test the result at desktop and phone widths.
 
 For your own page, use **File → New blank board**. Drop or paste PNG, JPEG or WebP screenshots. Draw a crop, add it to the board and repeat. Change the board size in the toolbar.
+
+![Snipraft editor with three sources, a composed synth shop and instructions for the hero](docs/editor.png)
 
 ## What travels with the design?
 
