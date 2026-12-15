@@ -2,7 +2,7 @@
 
 **把不同截图里的局部拼成一张网页草图，再把每个区域的修改要求交给编程 Agent。**
 
-[下载单文件离线版](https://github.com/Zwenpeng/snipraft/releases/latest/download/snipraft.html) · [示例交付包](https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/example.zip) · [English](../README.md)
+[**打开在线演示**](https://zwenpeng.github.io/snipraft/) · [下载单文件离线版](https://github.com/Zwenpeng/snipraft/releases/latest/download/snipraft.html) · [示例交付包](https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/example.zip) · [English](../README.md)
 
 ![Snipraft 中文工作台，示例页面分别从三张参考图裁出导航、首屏和功能卡片](editor-zh.png)
 

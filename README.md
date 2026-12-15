@@ -4,7 +4,7 @@
 
 Keep the navigation from one mockup, change the hero from another and borrow a third layout for feature cards. Snipraft turns the composition into numbered crops, a pixel layout and a Markdown brief. It runs in your browser without a model, account or API key.
 
-[**Download the offline editor**](https://github.com/Zwenpeng/snipraft/releases/latest/download/snipraft.html) · [Example ZIP](https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/example.zip) · [中文说明](docs/zh.md) · [CI](https://github.com/Zwenpeng/snipraft/actions/workflows/ci.yml)
+[**Open the live demo**](https://zwenpeng.github.io/snipraft/) · [Download the offline editor](https://github.com/Zwenpeng/snipraft/releases/latest/download/snipraft.html) · [Example ZIP](https://github.com/Zwenpeng/snipraft/releases/download/v1.0.0/example.zip) · [中文说明](docs/zh.md) · [CI](https://github.com/Zwenpeng/snipraft/actions/workflows/ci.yml)
 
 ![Snipraft editor with three sources on the left, a composed synth landing page and instructions for the hero on the right](docs/editor.png)
 
