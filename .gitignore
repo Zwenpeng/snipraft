@@ -1,0 +1,9 @@
+node_modules/
+dist/
+output/
+*.tgz
+*.snipraft.json
+.playwright-cli/
+.DS_Store
+.vscode/
+*.log

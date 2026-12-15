@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Snipraft · Visual briefs for coding agents</title>
+  </head>
+  <body>
+    <header>
+      <strong class="brand"
+        ><svg viewBox="0 0 36 36" width="33" height="33">
+          <rect width="36" height="36" rx="10" fill="#5d40e8" />
+          <path
+            fill="white"
+            d="M8 18V9h20l-6 6h-8v3zm20 0v9H8l6-6h8v-3z"
+          /></svg
+        >Snipraft</strong
+      >
+      <button id="project" data-icon="folder">
+        <span data-zh="工程">File</span> ▾
+      </button>
+      <input id="title" maxlength="120" aria-label="Project title" />
+      <div class="grow"></div>
+      <button id="lang">中文</button>
+      <button id="save" data-icon="save">
+        <span data-zh="保存工程">Save project</span>
+      </button>
+      <button
+        id="export"
+        title="Export brief"
+        class="primary"
+        data-icon="export"
+      >
+        <span data-zh="交付给 AI">Export brief</span>
+      </button>
+    </header>
+    <main>
+      <aside id="left">
+        <div class="row">
+          <h2 data-zh="参考图">References</h2>
+          <small id="count"></small>
+          <div class="grow"></div>
+          <button
+            id="upload"
+            class="light"
+            data-icon="plus"
+            title="Import images"
+          ></button>
+        </div>
+        <p data-zh="点击图片裁剪。也可拖入或粘贴图片。">
+          Select an image to crop. Drop or paste to import.
+        </p>
+        <div id="refs"></div>
+        <button class="dashed" id="add" data-icon="upload">
+          <span data-zh="导入截图">Add screenshots</span>
+        </button>
+      </aside>
+      <section id="workspace">
+        <div id="tools">
+          <button id="undo" data-icon="undo" title="Undo (Ctrl Z)"></button>
+          <button
+            id="redo"
+            data-icon="redo"
+            title="Redo (Ctrl Shift Z)"
+          ></button>
+          <i></i>
+          <button id="boardSize" data-icon="frame"></button>
+          <div class="grow"></div>
+          <button id="minus" data-icon="minus" title="Zoom out"></button>
+          <button id="fit" title="Fit artboard"></button>
+          <button id="plus" data-icon="plus" title="Zoom in"></button>
+          <button id="center" data-icon="fit" title="Fit artboard (F)"></button>
+        </div>
+        <div id="desk">
+          <div id="board"></div>
+          <div id="empty">
+            <b data-zh="从截图开始">Start with a screenshot</b>
+            <p data-zh="拖入、粘贴或者选择左侧参考图">
+              Drop, paste or crop a reference
+            </p>
+            <button class="primary" id="choose" data-zh="打开图片">
+              Choose images
+            </button>
+          </div>
+        </div>
+        <footer>
+          <span data-zh="拖动背景平移 · 滚轮缩放 · 方向键微调"
+            >Drag background to pan · Scroll to zoom · Arrows to nudge</span
+          ><button id="help" title="Help">?</button>
+        </footer>
+      </section>
+      <aside id="right">
+        <div class="row">
+          <h2 data-zh="图层">Layers</h2>
+          <small id="nLayers"></small>
+          <div class="grow"></div>
+          <button id="raise" data-icon="up" title="Move forward"></button
+          ><button id="lower" data-icon="down" title="Move backward"></button>
+        </div>
+        <div id="layers"></div>
+        <div id="props">
+          <div class="row">
+            <input id="name" maxlength="120" aria-label="Region name" /><button
+              id="lock"
+              title="Lock / unlock"
+            ></button>
+          </div>
+          <h3 data-zh="设计意图">Intent</h3>
+          <div id="intents"></div>
+          <div id="colors" class="row"></div>
+          <h3><label for="note" data-zh="给 AI 的说明">Agent note</label></h3>
+          <textarea rows="4" id="note" maxlength="2000"></textarea>
+          <h3 data-zh="位置和尺寸">Position &amp; size</h3>
+          <div class="grid" id="geometry"></div>
+          <div class="row" id="actions">
+            <button id="recrop" data-icon="crop">
+              <span data-zh="重裁">Recrop</span>
+            </button>
+            <button
+              id="stretch"
+              data-icon="fit"
+              title="Fit width using source proportions"
+            ></button
+            ><button id="duplicate" data-icon="copy" title="Duplicate"></button>
+            <button id="delete" data-icon="trash" title="Delete layer"></button>
+          </div>
+        </div>
+        <h3>
+          <label for="goal" data-zh="整个页面的要求">Page instructions</label>
+        </h3>
+        <textarea rows="3" id="goal" maxlength="2000"></textarea>
+      </aside>
+    </main>
+    <nav>
+      <button data-tab="left" data-zh="参考图">Sources</button
+      ><button data-tab="workspace" class="active" data-zh="画布">Canvas</button
+      ><button data-tab="right" data-zh="图层和说明">Inspector</button>
+    </nav>
+    <input
+      hidden
+      type="file"
+      id="images"
+      multiple
+      accept="image/png,image/jpeg,image/webp"
+    />
+    <input hidden type="file" id="load" accept=".json" />
+    <dialog id="modal">
+      <div class="row">
+        <h2 id="heading"></h2>
+        <div class="grow"></div>
+        <button id="close" data-icon="close" title="Close"></button>
+      </div>
+      <div id="body"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <!-- app -->
+  </body>
+</html>
